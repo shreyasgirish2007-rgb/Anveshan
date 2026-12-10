@@ -1,0 +1,12 @@
+# Local data and environment files
+Data_sets/
+Data_sets/**
+datasets/
+datasets/**
+**/*dataset*/
+training_data.csv
+test_data.csv
+.venv/
+venv/
+__pycache__/
+*.py[cod]
